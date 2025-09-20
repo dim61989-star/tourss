@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Жол</title>
+    <style>
+        * {
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            height: 100%;
+
+        }
+
+        header {
+            grid-area: header;
+            background-color: red;
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+            height: 80px;
+            justify-content: center;
+        }
+
+        .navbar {
+            width: 100%;
+            height: 40px;
+            background-color: brown;
+        }
+
+        .logo {
+            text-decoration: none;
+            color: rgba(255, 255, 0, 0.827);
+            font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+            font-size: 4rem;
+
+        }
+
+        nav>ul {
+            display: flex;
+            gap: 3rem;
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: larger;
+            list-style: none;
+            justify-content: center;
+            padding-top: 10px;
+        }
+
+        nav a {
+            text-decoration: none;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+
+        nav ul li a {
+
+            color: white;
+
+        }
+
+        .line {
+            text-decoration: underline;
+        }
+
+        .container {
+            padding-top: 20px;
+            text-align: center;
+
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            justify-content: center;
+
+        }
+
+        caption {
+            padding: 20px;
+        }
+
+        th,
+        td {
+            border: 1px solid black;
+            padding: 8px;
+            text-align: left;
+        }
+
+        th {
+            background-color: #f2f2f2;
+        }
+
+        .card {
+            width: 180px;
+
+        }
+
+        .container-fuild {
+            display: flex;
+            gap: 20px;
+            padding-top: 20px;
+        }
+
+        footer {
+            background-color: rgb(7, 98, 59);
+            color: white;
+            text-align: center;
+            width: 100%;
+            height: 50px;
+            margin-top: 120px;
+        }
+
+        .footer-text {
+            padding: 15px;
+            font-size: 20px;
+        }
+
+        @media (max-width:728px) and (min-width:10px) {
+            * {
+                padding: 0;
+                margin: 0;
+                box-sizing: border-box;
+            }
+
+            header {
+                height: 60px;
+            }
+
+            .logo {
+                font-size: 3rem;
+            }
+
+            nav>ul {
+                font-size: 10px;
+            }
+        }
+    </style>
+
+</head>
+
+<body>
+    <header>
+        <div><a class="logo" href="/index.html">Кыргызстан</a></div>
+    </header>
+
+    <nav class="navbar">
+        <div class="menu"></div>
+        <ul class="#">
+            <li><a href="./2bet.html">Эс алуучу жайлар</a></li>
+            <li><a href="./3bet.html">Биздин курам</a></li>
+            <li><a class="line" href="">Жол</a></li>
+            <li><a href="./contac.html">Катталуу</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <h1>Маалымат катары.</h1>
+        <table>
+            <caption>Борборубуз Бишкектен башка аймактарга чейинки аралык.</caption>
+            <thead>
+                <tr>
+                    <th>Аталышы</th>
+                    <th>Аралык</th>
+                    <th>Унаа менен</th>
+                    <th>Учак менен</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Баткен</td>
+                    <td>689 км</td>
+                    <td>9 саат 41 мунот</td>
+                    <td>50 мунот</td>
+                </tr>
+
+                <tr>
+                    <td>Ош</td>
+                    <td>5763 км</td>
+                    <td>10-12 саат</td>
+                    <td>45 мунот</td>
+                </tr>
+
+                <tr>
+                    <td>Жалал-Абад</td>
+                    <td> 450-475 км</td>
+                    <td>6-7 саат</td>
+                    <td>40 мунот</td>
+                </tr>
+
+                <tr>
+                    <td>Нарын</td>
+                    <td>305 км</td>
+                    <td>4 саат</td>
+                    <td>35-40 мунот</td>
+                </tr>
+                <tr>
+                    <td>Талас</td>
+                    <td>296 км</td>
+                    <td>4 саат</td>
+                    <td>40 мунот</td>
+                </tr>
+                <tr>
+                    <td>Чуй</td>
+                    <td>-</td>
+                    <td>-</td>
+                    <td>-</td>
+                </tr>
+
+                <tr>
+                    <td>Ысык-Көл</td>
+                    <td>252 км</td>
+                    <td>3,5; 5 саат</td>
+                    <td>40 мунот</td>
+
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <!-- <h2>Баткенден Айгул гулуно чейин</h2>
+    <div class="container-fuild">
+        <table class="card">
+            <thead>
+                <tr>
+                    <th>Аталышы</th>
+                    <th>Аралык</th>
+                    <th>Унаа менен</th>
+                </tr>
+            </thead>
+            
+            <tbody>
+                <tr>
+                    <td>jnj</td>
+                    <td>jnj</td>
+                    <td>jnj</td>
+                </tr>
+            </tbody>
+
+
+        </table>
+
+        <table class="card">
+            <thead>
+                <tr>
+                    <th>Аталышы</th>
+                    <th>Аралык</th>
+                    <th>Унаа менен</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Ба</td>
+                    <td>jnj</td>
+                    <td>jnj</td>
+                </tr>
+            </tbody>
+
+
+        </table>
+
+    </div> -->
+</body>
+
+<footer>
+    <p class="footer-text">&copy; Кыргызстан 2025.</p>
+</footer>
+
+</html>

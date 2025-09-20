@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Катталуу</title>
+    <style>
+        * {
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            height: 100%;
+        }
+
+        header {
+            grid-area: header;
+            background-color: red;
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+            height: 80px;
+            justify-content: center;
+        }
+
+        .navbar {
+            width: 100%;
+            height: 40px;
+            background-color: brown;
+        }
+
+        .logo {
+            text-decoration: none;
+            color: rgba(255, 255, 0, 0.827);
+            font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+            font-size: 4rem;
+
+        }
+
+        nav>ul {
+            display: flex;
+            gap: 3rem;
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: larger;
+            list-style: none;
+            justify-content: center;
+            padding-top: 10px;
+        }
+
+        nav a {
+            text-decoration: none;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+
+        nav ul li a {
+
+            color: white;
+
+        }
+
+        .line {
+            text-decoration: underline;
+        }
+
+        img {
+            width: 100%;
+        }
+
+        .container {
+            text-align: center;
+
+        }
+
+        h1 {
+            padding-top: 30px;
+            font-size: 3rem;
+        }
+
+        .form-body {
+            padding: 20px;
+
+
+        }
+
+        .form-label {
+            font-size: 2rem;
+            display: block;
+            padding: 20px;
+        }
+
+        .form-control {
+            width: 80%;
+            height: 50px;
+            border: solid;
+            font-size: 2rem;
+        }
+
+        .form-area {
+            width: 70%;
+            height: 160px;
+            border: solid;
+            font-size: 2rem;
+        }
+
+        .button {
+            background-color: rgb(19, 19, 196);
+            border: none;
+            border-radius: 5px;
+            width: 200px;
+            height: 50px;
+            font-size: 15px;
+            margin: 25px;
+            color: white;
+        }
+
+
+
+        footer {
+            background-color: rgb(7, 98, 59);
+            color: white;
+            text-align: center;
+            width: 100%;
+            height: 50px;
+        }
+
+        .footer-text {
+            padding: 15px;
+            font-size: 20px;
+        }
+
+        @media  (max-width:728px) and (min-width:10px) {
+             * {
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+
+         header {
+            height: 60px;
+         }
+
+         .logo {
+            font-size: 3rem;
+         }
+
+          nav>ul {
+            font-size:10px;
+          }
+
+
+        }
+    </style>
+
+</head>
+
+<body>
+    <header>
+        <div><a class="logo" href="/index.html">Кыргызстан</a></div>
+    </header>
+
+    <nav class="navbar">
+        <div class="menu"></div>
+        <ul class="#">
+            <li><a href="./2bet.html">Эс алуучу жайлар</a></li>
+            <li><a href="./3bet.html">Биздин курам</a></li>
+            <li><a href="./jol.html">Жол</a></li>
+            <li><a class="line" href="#">Катталуу</a></li>
+        </ul>
+    </nav>
+
+
+    <img src="https://tripplanet.ru/wp-content/uploads/asia/kyrgyzstan/bishkek/dostoprimechatelnosti-bishkeka.jpg"
+        class="" alt="...">
+
+    <main>
+        <div class="container">
+            <h1>Биз менен байланышуу</h1>
+            <form action="/register" method="post">
+                <div class="form-body">
+                    <label for="name" class="form-label">Name</label>
+                    <input type="text" class="form-control" id="name" required>
+                </div>
+
+                <div class="form-body">
+                    <label for="email" class="form-label">Email</label>
+                    <input type="email" class="form-control" id="email" required>
+                </div>
+
+                <div class="form-body">
+                    <label for="phone" class="form-label">Phone Number</label>
+                    <input type="tel" class="form-control" id="phone" required>
+                </div>
+
+                <div class="form-body">
+                    <label for="exampleFormControlTextarea1" class="form-label">Example textarea</label>
+                    <textarea class="form-area" id="exampleFormControlTextarea1" rows="3"></textarea>
+                </div>
+
+                <div>
+                    <button type="submit" class="button">Жуктоо</button>
+                </div>
+            </form>
+
+        </div>
+    </main>
+
+</body>
+
+<footer>
+    <p class="footer-text">&copy; Кыргызстан 2025.</p>
+</footer>
+
+</html>

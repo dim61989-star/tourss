@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Биздин курам</title>
+    <style>
+        * {
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            height: 100%;
+
+        }
+
+        header {
+            grid-area: header;
+            background-color: red;
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+            height: 80px;
+            justify-content: center;
+        }
+
+        .navbar {
+            width: 100%;
+            height: 40px;
+            background-color: brown;
+        }
+
+        .logo {
+            text-decoration: none;
+            color: rgba(255, 255, 0, 0.827);
+            font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+            font-size: 4rem;
+
+        }
+
+        nav>ul {
+            display: flex;
+            gap: 3rem;
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: larger;
+            list-style: none;
+            justify-content: center;
+            padding-top: 0px;
+            
+            
+        }
+
+        nav a {
+            text-decoration: none;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+
+        nav ul li a {
+
+            color: white;
+
+        }
+
+        .line {
+            text-decoration: underline;
+        }
+
+        .container {
+            display: flex;
+            justify-content: center;
+        }
+
+        h1 {
+            font-size: 4rem;
+            text-align: center;
+            padding: 40px;
+        }
+
+        span {
+            color: darkblue;
+        }
+
+        .card {
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            border-radius: 20px;
+            width: 30rem;
+            height: 55rem;
+            margin: 20px;
+            text-align: center;
+            border: solid;
+        }
+
+
+
+        img {
+            width: 100%;
+            border-radius: 15px;
+        }
+
+
+        .card-body {
+            text-align: center;
+        }
+
+        h2 {
+            padding-top: 15px;
+        }
+
+        ul {
+            text-align: left;
+            padding-left: 40px;
+            padding-top: 20px;
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+        }
+
+        li {
+            padding: 10px;
+        }
+
+
+        .button {
+            background-color: rgb(19, 19, 196);
+            border: none;
+            border-radius: 5px;
+            width: 200px;
+            height: 50px;
+            font-size: 15px;
+            margin: 10px;
+        }
+
+        .button a {
+            color: white;
+            text-decoration: none;
+        }
+
+        footer {
+            background-color: rgb(7, 98, 59);
+            color: white;
+            text-align: center;
+            width: 100%;
+            height: 50px;
+        }
+
+        .footer-text {
+            padding: 15px;
+            font-size: 20px;
+        }
+
+         @media (min-width:728px) and (max-width:1024px) { 
+            * {
+                padding: 0;
+                margin: 0;
+                box-sizing: border-box;
+            }
+
+            body {
+                height: 100%;
+
+            }
+
+
+            .container {
+                display: grid;
+
+
+            }
+
+            .card {
+                box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+                border-radius: 20px;
+                width: 35rem;
+                height: 60rem;
+                margin: 20px;
+            }
+
+            img {
+                width: 100%;
+                border-radius: 15px;
+                padding: none;
+            }
+
+            .button {
+                margin: 0;
+            }
+        } 
+
+         @media  (max-width:728px) and (min-width:10px) {
+             * {
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+
+         header {
+            height: 60px;
+         }
+
+         .logo {
+            font-size: 3rem;
+         }
+
+
+          nav>ul {
+            font-size:10px;
+          }
+
+          h1 {
+            font-size: 3rem;
+          }
+          
+
+           .container {
+                display: grid;
+
+
+            }
+
+          .card {
+                box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+                border-radius: 20px;
+                width: 20rem;
+                height: 55rem;
+                margin: 20px;
+            }
+
+
+        }
+    </style>
+
+</head>
+
+<body>
+    <header>
+        <div><a class="logo" href="/index.html">Кыргызстан</a></div>
+    </header>
+
+    <nav class="navbar">
+        <div class="menu"></div>
+        <ul class="#">
+            <li><a href="./2bet.html">Эс алуучу жайлар</a></li>
+            <li><a class="line" href="./3bet.html">Биздин курам</a></li>
+            <li><a href="./jol.html">Жол</a></li>
+            <li><a href="./contac.html">Катталуу</a></li>
+        </ul>
+    </nav>
+
+    <section>
+
+        <h1>Сизди коштоп журуучу <span>ГИД</span> кызматкерлери.</h1>
+        <div class="container">
+            <div class="card">
+                <div class="card-title">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZdOCHOqIfd67MVBjtC0ju8aQNVc0jx2OHyQ&s"
+                        alt="">
+                    <div class="card-body">
+                        <h2>Арзыбек</h2>
+                        <ul>
+                            <li>Иш кананын жетекчиси.</li>
+                            <li>Туристтик боюнча жогорку билими, 10 жылдык тажрыйбасы бар. </li>
+                            <li>Англис, орус, кытай, турк тилдерин билет. </li>
+                            <li>Туристер менен Америка, Австралия, Сингапур олколорундо иштешкен.</li>
+                            <li>Кыргызстандагы эс алуучу эн жакшы жерлердин баарын билет.</li>
+                        </ul>
+                    </div>
+                    <button class="button">
+                        <a href="./contac.html">Тандоо</a>
+                    </button>
+                </div>
+            </div>
+
+
+            <div class="card">
+                <div class="card-title">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIhyuKMuovKILOGhvNFh9uRKDX9cEgTHfIsLl6kGcqNvWVR8ws-GwmAHQ6hXvk9ms2tVU&usqp=CAU"
+                        alt="">
+                    <div class="card-body">
+                        <h2>Элиза</h2>
+                        <ul>
+                            <li>Иш кананын жетекчисинин орун басары.</li>
+                            <li>Туристтик боюнча жогорку билими, 3 жылдык тажрыйбасы бар, адамдар менен жакшы мамиле
+                                тузо алат.</li>
+                            <li>Англис, орус, француз, араб тилдеринде эркин суйлойт.</li>
+                            <li>Мурда котормочу болуп иштеген.</li>
+                            <li>Кыргызстандын тарыхый жерлерин, музейлерин жакшы билет.</li>
+                        </ul>
+                    </div>
+                    <button class="button">
+                        <a href="./contac.html">Тандоо</a>
+                    </button>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-title">
+                    <img class="card-img"
+                        src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRkRqR9dBpOoLSKebbNHa5SOODUEmWS3sb0LA&s"
+                        alt="">
+                    <div class="card-body">
+                        <h2>Касым</h2>
+                        <ul>
+                            <li>Туристерди коштоп журуучу.</li>
+                            <li>Экология, туристтерди коштоо жаатында жогорку билимдуу, мыкты адис. </li>
+                            <li>Англис, турк, немец тилдерин эн мыкты которо алат.</li>
+                            <li>Кыргызстанда, чет олколордо осумдукторду остуруу менен алектенген.</li>
+                            <li>Кыргызстандагы жайлоолор, жаныбарлар боюнча маалыматы кенен.</li>
+                        </ul>
+                    </div>
+                    <button class="button">
+                        <a href="./contac.html">Тандоо</a>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+
+    </section>
+
+    <section>
+
+
+        <div class="container">
+            <div class="card">
+                <div class="card-title">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxxhQPlP0FKcM5lvPOY9k2PHZRJ1i6fZgBW0XGrrQtrBwzPvFSOKviSKwkfeM8UI-IKaU&usqp=CAU"
+                        alt="">
+                    <div class="card-body">
+                        <h2>Айбек</h2>
+                        <ul>
+                            <li>Туристерди коштоп журуучу.</li>
+                            <li>Туристтерди коштоо, география тармагында жогорку билимдуу. </li>
+                            <li>Англис, корей, турк тилдеринде эркин суйлойт.</li>
+                            <li>Кореада, Малазияда, Америкада туристтер менен иштешкен.</li>
+                            <li>Кыргызстандагы тоолору, токойлору, суулары боюнча жакшы билет. </li>
+                        </ul>
+                    </div>
+                    <button class="button">
+                        <a href="./contac.html">Тандоо</a>
+                    </button>
+                </div>
+            </div>
+
+
+            <div class="card">
+                <div class="card-title">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYwP_w0Q8BVwNkcpv8tJkrXr0nRogaKaPnqA&s"
+                        alt="">
+                    <div class="card-body">
+                        <h2>Гулнур</h2>
+                        <ul>
+                            <li>Туристерди коштоп журуучу.</li>
+                            <li>Туристтик жана Англис тили боюнча жогорку билимдуу, 5 жылдык тажрыйбасы бар. </li>
+                            <li>Англис, кытай, орус, тилдерин билет.</li>
+                            <li>Англияда, Кыргызстанда туристтик жаатында эмгектенген.</li>
+                            <li>Кыргызстандагы тарыхый жайлары жонундо маалыматы кен.</li>
+                        </ul>
+                    </div>
+                    <button class="button">
+                        <a href="./contac.html">Тандоо</a>
+                    </button>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-title">
+                    <img class="card-img"
+                        src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSsmhpdAALrXNuPa_uGUlr4EPJzZPUY-_REYQ&s"
+                        alt="">
+                    <div class="card-body">
+                        <h2>Тилек</h2>
+                        <ul>
+                            <li>Туристерди коштоп журуучу.</li>
+                            <li>Туристтик жана альпинисттик жогорку билимдин ээси.</li>
+                            <li>Англис, араб, француз тилдеринде эркин суйлойт.</li>
+                            <li>Францияда котормочу, археолог болуп эмгектенген.</li>
+                            <li>Чыгаан инсандар , тарыхый буюмдар жонундо туурасында коп.</li>
+                        </ul>
+                    </div>
+                    <button class="button">
+                        <a href="./contac.html">Тандоо</a>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+
+    </section>
+</body>
+
+
+<footer>
+    <p class="footer-text">&copy; Кыргызстан 2025.</p>
+</footer>
+
+</html>
